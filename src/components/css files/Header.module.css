@@ -1,0 +1,54 @@
+.headerComp {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(200, 197, 197, 0.3);
+  backdrop-filter: blur(12px);
+  z-index: 3;
+}
+.headBox {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 100px 15px 100px;
+  width: 100%;
+}
+
+.ModAndBtn {
+  display: flex;
+  gap: 20px;
+}
+.Link {
+  text-decoration: none;
+  color: rgb(50, 48, 48);
+  font-size: 1.2rem;
+  margin-top: 5px;
+}
+.Links {
+  display: flex;
+  gap: 20px;
+}
+.ConnectBtn {
+  text-decoration: none;
+  color: white;
+  background-color: rgb(98, 72, 183);
+  padding: 8px 25px;
+  border-radius: 20px;
+}
+.ModeDiv {
+  padding: 5px;
+  border: 1px solid black;
+  border-radius: 50%;
+}
+
+@media screen and (max-width: 750px) {
+  .Links {
+    display: none;
+  }
+  .logo {
+    width: 40%;
+  }
+  .headBox {
+    padding: 10px 5px 10px 5px;
+  }
+}

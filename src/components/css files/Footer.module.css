@@ -1,0 +1,109 @@
+.FooterDiv {
+  background-color: rgb(249, 247, 247);
+}
+.FooterDivDark {
+  background-color: oklch(0.21 0.034 264.665);
+}
+.Footer {
+  width: 80%;
+  text-align: left;
+  color: rgb(87, 85, 85);
+}
+.Box {
+  display: inline-block;
+  width: 40%;
+  margin-right: 20%;
+  position: relative !important;
+  bottom: 25px !important;
+}
+.Box2 {
+  display: inline-block;
+  width: 40%;
+}
+.p {
+  margin: 5px;
+}
+.email {
+  width: 72%;
+  height: 45px;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid rgb(99, 99, 97);
+}
+.subscribeBtn {
+  padding: 10px 15px;
+  width: 25%;
+  border-radius: 5px;
+  background-color: rgb(116, 28, 209);
+  font-weight: 500;
+  color: aliceblue;
+  margin-left: 2%;
+}
+
+.emilBox {
+  margin-top: 20px;
+}
+.footerP {
+  margin: 20px 0;
+}
+.Link {
+  text-decoration: none;
+  color: rgb(87, 85, 85);
+}
+.Links {
+  display: flex;
+  gap: 20px;
+}
+.CopyPara {
+  display: inline-block;
+}
+.LinksDiv {
+  display: inline-block;
+  position: relative;
+  left: 78%;
+}
+.link1 {
+  text-decoration: none;
+  margin: 10px;
+}
+
+@media screen and (max-width: 1050px) {
+  .Footer {
+    width: 90%;
+  }
+  .LinksDiv {
+    left: 60%;
+  }
+  .email {
+    width: 65%;
+  }
+  .subscribeBtn {
+    width: 32%;
+  }
+}
+@media screen and (max-width: 750px) {
+  .Box {
+    width: 95%;
+    margin-right: 0px;
+  }
+  .Box2 {
+    display: block;
+    width: 95%;
+  }
+  .LinksDiv {
+    display: block;
+    left: 0%;
+  }
+  .link1 {
+    font-size: 0.8rem !important;
+  }
+  .emilBox {
+    width: 100%;
+  }
+  .email {
+    width: 65% !important;
+  }
+  .subscribeBtn {
+    width: 32%;
+  }
+}
